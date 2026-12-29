@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleName</key><string>FastPhotoViewer</string>
+<key>CFBundleIdentifier</key><string>local.sergey.FastPhotoViewer</string>
+<key>CFBundleExecutable</key><string>FastPhotoViewer</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>6</string>
+<key>CFBundleShortVersionString</key><string>1.2</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>CFBundleIconFile</key><string>AppIcon.icns</string>
+<key>UTImportedTypeDeclarations</key>
+<array><dict>
+<key>UTTypeIdentifier</key><string>com.adobe.xmp</string>
+<key>UTTypeDescription</key><string>XMP Metadata</string>
+<key>UTTypeConformsTo</key><array><string>public.xml</string></array>
+<key>UTTypeTagSpecification</key><dict>
+<key>public.filename-extension</key><array><string>xmp</string></array>
+</dict></dict></array>
+<key>CFBundleDocumentTypes</key>
+<array><dict>
+<key>CFBundleTypeName</key><string>Photograph</string>
+<key>CFBundleTypeRole</key><string>Viewer</string>
+<key>LSHandlerRank</key><string>Alternate</string>
+<key>LSItemContentTypes</key><array>
+<string>public.jpeg</string><string>public.heic</string><string>public.heif</string>
+<string>public.png</string><string>public.tiff</string><string>com.nikon.raw-image</string>
+</array>
+</dict><dict>
+<key>CFBundleTypeName</key><string>XMP Metadata</string>
+<key>CFBundleTypeRole</key><string>Viewer</string>
+<key>LSHandlerRank</key><string>Alternate</string>
+<key>LSItemContentTypes</key><array><string>com.adobe.xmp</string></array>
+</dict></array>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>
